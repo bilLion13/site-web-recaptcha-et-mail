@@ -1,0 +1,400 @@
+/**
+ * Feuille de Styles CSS - Travail Carl PHP
+ * 
+ * Contient les styles personnalisés pour :
+ * - Pages d'authentification (login/enregistrement)
+ * - Pages de contenu
+ * - Tableaux d'administration
+ * - Cartes personnelles
+ * - Responsive design
+ */
+
+/* ========================= */
+/* RÉINITIALISATION GLOBALE */
+/* ========================= */
+
+/* Réinitialiser les marges et padding par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========================= */
+/* STYLES GLOBAUX DU BODY */
+/* ========================= */
+
+body {
+  /* Police du système pour un rendu moderne */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* Gradient de fond du site */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  /* Hauteur minimale 100% de la fenêtre */
+  min-height: 100vh;
+}
+
+/* ========================= */
+/* AUTHENTIFICATION - LOGIN/ENREGISTREMENT */
+/* ========================= */
+
+/* Conteneur principal pour les cartes d'auth */
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  min-height: 90vh;
+  overflow: visible; /* IMPORTANT */
+}
+
+/* Cartes d'authentification */
+.auth-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+/* Effet survol des cartes */
+.auth-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Titres des cartes d'auth */
+.auth-card h2,
+.auth-card h3 {
+  text-align: center;
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+/* Formulaires dans les cartes */
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Champs d'entrée */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Boutons dans les cartes */
+.auth-card button {
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+
+/* Bouton principal (connexion) */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Bouton succès (créer utilisateur) */
+.btn-success {
+  background: #04AA6D;
+  color: white;
+}
+
+.btn-success:hover {
+  opacity: 0.9;
+}
+
+/* Bouton annulation/danger */
+.btn-cancel {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f44336;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Boîte de message d'erreur */
+.error-box {
+  background: #ffdddd;
+  color: red;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Boîte de message de succès */
+.success-box {
+  background: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* ========================= */
+/* CONTENEUR DES PAGES */
+/* ========================= */
+
+.page-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Titre principal des pages */
+.page-container h1 {
+  text-align: center;
+  color: white;
+  font-size: 2.8em;
+  margin-bottom: 30px;
+}
+/* PARAGRAPHES SOUS TITRE */
+.page-container > p,
+.personnel-container > p {
+  text-align: center;
+  color: white;
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* ========================= */
+/* CARTES DE CONTENU GÉNÉRIQUES */
+/* ========================= */
+
+.content-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+
+  background: white;
+  border-radius: 15px;
+  margin-bottom: 40px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+.content-card img {
+  width: 250px;
+  height: auto;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+/* TEXTE */
+.content-text {
+  flex: 1;
+}
+/* ========================= */
+/* TABLEAUX D'ADMINISTRATION */
+/* ========================= */
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Cellules du tableau */
+.table th,
+.table td {
+  padding: 10px;
+  text-align: center;
+}
+
+/* ========================= */
+/* PAGE PERSONNEL - LÉGENDES SPORTIVES */
+/* ========================= */
+
+.personnel-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Titre de la page personnelle */
+.personnel-container h1 {
+  text-align: center;
+  color: white;
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+/* Cartes de légendes */
+.legend-card {
+  background: white;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  
+}
+
+/* Images dans les cartes de légendes */
+.legend-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Contenu textuel des cartes */
+.legend-content {
+  flex: 1;
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN (Mobile) */
+/* ========================= */
+
+@media (max-width: 768px) {
+  /* Sur mobile, empiler les images et le texte verticalement */
+  .legend-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Centrer les images sur mobile */
+  .legend-card img {
+    margin: 0 0 15px 0;
+  }
+}
+
+/* ========================= */
+/* IMAGES GLOBALES */
+/* ========================= */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+/* ========================= */
+/* PAGE 2 - LISTE DES ÉQUIPES CHAMPIONNES DE LA LIGUE DES CHAMPIONS DE L'UEFA */
+.teams-list {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.teams-list h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* LISTE */
+.teams-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* CHAQUE LIGNE */
+.teams-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  background: #f5f7ff;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+/* EFFET HOVER */
+.teams-list li:hover {
+  background: #667eea;
+  color: white;
+  transform: scale(1.02);
+}
+
+/* NOM EQUIPE */
+.teams-list li span {
+  font-weight: 500;
+}
+
+/* NOMBRE DE TITRES */
+.teams-list li strong {
+  background: #667eea;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* ADAPTATION HOVER */
+.teams-list li:hover strong {
+  background: white;
+  color: #667eea;
+}
+
+/* CARTE CONCLUSION */
+.conclusion-card {
+  justify-content: center;
+  text-align: center;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* PAGE 3 - SYSTÈMES DE VÉRIFICATION */
+.card {
+            border: 2px solid #eee;
+            border-radius: 10px;
+            padding: 25px;
+            transition: all 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+            border-color: #667eea;
+        }
+        
+        .card-emoji {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+        
+        .card-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .card-desc {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .g-recaptcha {
+    transform: scale(0.9);
+    transform-origin: center;
+}
